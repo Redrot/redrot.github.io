@@ -16,7 +16,7 @@ If you'd like to hear about my current projects, feel free to contact me directl
 
 | Title | Co-Authors | Journal | [arXiv](https://lordoftheisles.bandcamp.com/track/arxiv-mirage) |
 | ----- | ---------- | ------- | ----- |
-| **19.** The unusual tensor-triangular geometry of Delannoy categories | [Nate Harman](https://www.nateharman.com/) | | Draft available upon request | 
+| **19.** The unusual tensor-triangular geometry of Delannoy categories | [Nate Harman](https://www.nateharman.com/) | | [Nerves of Steel counterexample available here, full draft available upon request](https://www.samkmiller/com/assets/pdf/Nerves_counterexample_snipped_12_6.pdf) | 
 | **18.** Integral permutation twisted cohomology: an auspicious twist is all you need |  [Juan Omar Gómez](https://sites.google.com/cimat.mx/juanomargomez/home?authuser=0) | Submitted | [2610.40602](https://arxiv.org/abs/2610.40602) |
 | **17.** Appendix to: Periods in equivariant and motivic contexts by Martin Gallauer | [Martin Gallauer](https://mgallauer.warwick.ac.uk/) | Submitted | [2511.14325](https://arxiv.org/abs/2511.14325) |
 | **16.** Non-orientable representation spheres | | | [2608.18015](https://arxiv.org/abs/2608.18015) |
